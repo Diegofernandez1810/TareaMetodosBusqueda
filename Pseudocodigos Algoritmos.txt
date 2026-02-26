@@ -1,0 +1,43 @@
+Algoritmo BusquedaBinaria
+
+Entrada: arreglo ordenado A, numero a buscar T
+Salida: posicion del numero o -1 si no esta
+
+Inicio
+    bajo ← 0
+    alto ← tamaño del arreglo - 1
+
+    Mientras bajo sea menor o igual a alto hacer
+        medio ← (bajo + alto) / 2
+
+        Si A[medio] es igual a T entonces
+            retornar medio
+        Sino
+            Si A[medio] es menor que T entonces
+                bajo ← medio + 1
+            Sino
+                alto ← medio - 1
+            FinSi
+        FinSi
+    FinMientras
+
+    retornar -1
+Fin
+
+
+Algoritmo BusquedaLineal
+
+Entrada: arreglo A, numero a buscar T
+Salida: posicion del numero o -1 si no esta
+
+Inicio
+    Para i desde 0 hasta tamaño del arreglo - 1 hacer
+        Si A[i] es igual a T entonces
+            retornar i
+        FinSi
+    FinPara
+
+    retornar -1
+Fin
+
+
